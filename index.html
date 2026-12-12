@@ -1,0 +1,619 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRACKER | Music Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+<header class="main-header">
+
+    <div class="header-brand">
+        <h1>TRACKER<span>.</span></h1>
+        <p>SPANISH UNDERGROUND CULTURE</p>
+    </div>
+
+    <nav class="main-nav">
+        <a href="#inicio">INICIO</a>
+        <a href="#charts">CHARTS</a>
+        <a href="#underground">UNDERGROUND</a>
+        <a href="#artistas">ARTISTAS</a>
+        <a href="#tracks">TRACKS</a>
+        <a href="#news">NEWS</a>
+        <a href="#concerts">LIVE</a>
+    </nav>
+    
+<div class="header-search">
+    <span>⌕</span>
+    <input type="text" id="searchInput" placeholder="BUSCAR ARTISTA O CANCIÓN...">
+</div>
+
+<div id="searchResults" class="search-results"></div>
+
+</header>
+
+
+
+    <main>
+        <section class="hero" id="inicio">
+
+    <div class="hero-content">
+
+        <span class="subtitle">SPANISH UNDERGROUND CULTURE</span>
+
+        <h2>EL UNDERGROUND<br>TIENE SU PROPIO SONIDO.</h2>
+
+        <p>
+            Descubre los artistas que están dando forma
+            a la escena underground española, sus nuevos
+            lanzamientos y todo lo que se mueve alrededor
+            de esta cultura.
+        </p>
+
+        <a href="#underground" class="hero-button">ENTRA EN LA ESCENA</a>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="images/hero2.jpg" alt="Escena musical underground">
+    </div>
+
+</section>
+
+<section class="charts" id="charts">
+
+    <div class="section-title">
+        <span>TRACKER CHARTS</span>
+        <h2>EL SONIDO QUE MUEVE LA ESCENA.</h2>
+        <p>Descubre los artistas y canciones que están destacando dentro del underground español. Rankings, tendencias y movimientos de la escena.</p>
+    </div>
+
+    <div class="chart-cards">
+
+        <div class="chart-card">
+            <span>01</span>
+            <h3>ARTISTAS DESTACADOS</h3>
+            <p>Los nombres que están dejando huella en la escena.</p>
+        </div>
+
+        <div class="chart-card">
+            <span>02</span>
+            <h3>TRACKS DESTACADOS</h3>
+            <p>Los temas que están marcando el sonido underground.</p>
+        </div>
+
+        <div class="chart-card">
+            <span>03</span>
+            <h3>UNDERGROUND RADAR</h3>
+            <p>Nuevos talentos y sonidos que merecen ser descubiertos.</p>
+        </div>
+
+    </div>
+
+        </section>
+        
+<!-- SECCIÓN ARTISTAS -->
+<section class="artists" id="artistas">
+
+    <div class="section-title">
+        <span>TRACKER ARTISTS</span>
+        <h2>ARTISTAS DESTACADOS.</h2>
+        <p>Conoce a los artistas que dan identidad al underground español. Sus historias, su evolución, sus lanzamientos y todo lo que hay detrás de su música.</p>
+    </div>
+
+    <div class="artists-grid">
+
+    <article class="artist-card">
+        <img src="images/mda.jpeg" alt="MDA">
+
+        <div class="artist-info">
+            <h3>MDA</h3>
+            <p>El mejor directo de la escena</p>
+            <button onclick="openArtist('mda')">VER PERFIL</button>
+        </div>
+    </article>
+    <article class="artist-card">
+    <img src="images/metrika.jpeg" alt="Metrika">
+
+    <div class="artist-info">
+        <h3>METRIKA</h3>
+        <p>Impulsiva y Mediterránea</p>
+        <button onclick="openArtist('metrika')">VER PERFIL</button>
+    </div>
+</article>
+<article class="artist-card">
+    <img src="images/lorna.jpg" alt="Lorna">
+
+    <div class="artist-info">
+        <h3>LORNA</h3>
+        <p>La reina del punto</p>
+        <button onclick="openArtist('lorna')">VER PERFIL</button>
+    </div>
+</article>
+
+</div>
+
+</section>
+
+<section class="explore-artists" id="explorar-artistas">
+    <div class="section-title">
+        <span>TRACKER DATABASE</span>
+        <h2>EXPLORA EL UNDERGROUND.</h2>
+        <p>Descubre artistas, sus perfiles, música y trayectoria.</p>
+    </div>
+
+    <div class="artist-database-search">
+        <input
+            type="text"
+            id="artistDatabaseSearch"
+            placeholder="BUSCAR ENTRE LOS ARTISTAS..."
+        >
+    </div>
+
+    <div class="database-stats">
+        <span>ARTISTS DATABASE</span>
+        <span>Explora el talento oculto de la escena</span>
+    </div>
+<div id="artistDatabaseResults" class="artist-database-results"></div>
+</section>
+<!-- SECCIÓN TRACKS -->
+<section class="tracks" id="tracks">
+
+    <div class="section-title">
+        <span>TRACKER TRACKS</span>
+        <h2>Canciones para ti.</h2>
+        <p>Descubre las canciones que están construyendo el sonido de la escena underground española. Lanzamientos, colaboraciones y evolución musical.</p>
+    </div>
+
+    
+<div id="tracksGrid" class="tracks-grid">
+
+    <a class="track-card" href="https://open.spotify.com/track/6p9siLbtIhBzx2y4LNUrIF" target="_blank">
+        <img src="https://open.voidware.de/track/6p9siLbtIhBzx2y4LNUrIF" class="track-cover" alt="10g de polen Remix">
+        <span class="track-number">01</span>
+        <span class="track-name">10g de polen Remix</span>
+        <span class="track-artist">Serchito trambotiko, Goa, dn.aire</span>
+    </a>
+
+    <a class="track-card" href="https://open.spotify.com/track/0TgduR1P1PCvHzfnF1Gz2U" target="_blank">
+        <img src="https://open.voidware.de/track/0TgduR1P1PCvHzfnF1Gz2U" class="track-cover" alt="EsPaNTaPaJarOs">
+        <span class="track-number">02</span>
+        <span class="track-name">EsPaNTaPaJarOs</span>
+        <span class="track-artist">Bby Demon</span>
+    </a>
+
+    <a class="track-card" href="https://open.spotify.com/track/59UT3zWpFwROD3DmsIIZz7" target="_blank">
+        <img src="https://open.voidware.de/track/59UT3zWpFwROD3DmsIIZz7" class="track-cover" alt="Pa q me escribes?">
+        <span class="track-number">03</span>
+        <span class="track-name">Pa q me escribes?</span>
+        <span class="track-artist">Vreno Yg</span>
+    </a>
+
+    <a class="track-card" href="https://open.spotify.com/track/1gL4Iwf7eY3PvR2aR2M5pJ" target="_blank">
+        <img src="https://open.voidware.de/track/1gL4Iwf7eY3PvR2aR2M5pJ" class="track-cover" alt="TARAMBANA SESSION #4">
+        <span class="track-number">04</span>
+        <span class="track-name">TARAMBANA SESSION #4</span>
+        <span class="track-artist">Beefsoup y colaboradores</span>
+    </a>
+
+</div>
+
+<button class="discover-more" id="togglePlaylists">
+    DESCUBRIR PLAYLISTS →
+</button>
+<!-- PLAYLISTS TRACKER -->
+<div class="tracker-playlists" id="trackerPlaylists">
+
+    <div class="section-title">
+        <span>TRACKER COMMUNITY</span>
+        <h2>Tu música. Tu escena.</h2>
+        <p>Cuatro playlists creadas para diferentes estados de ánimo y sonidos.</p>
+    </div>
+
+    <div class="playlists-grid">
+
+    <a href="https://open.spotify.com/playlist/2flpVKnOhlz1dHTeMlcfyG" target="_blank" class="playlist-card">
+        <iframe src="https://open.spotify.com/embed/playlist/2flpVKnOhlz1dHTeMlcfyG?utm_source=generator"
+        width="100%" height="352" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <h3>SAD VIBES</h3>
+    </a>
+
+    <a href="https://open.spotify.com/playlist/069UYhFT85cmVTV116d9Br" target="_blank" class="playlist-card">
+        <iframe src="https://open.spotify.com/embed/playlist/069UYhFT85cmVTV116d9Br?utm_source=generator"
+        width="100%" height="352" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <h3>CHILL VIBES</h3>
+    </a>
+
+    <a href="https://open.spotify.com/playlist/3OMDh8byU3ziE3eF8kpIdb" target="_blank" class="playlist-card">
+        <iframe src="https://open.spotify.com/embed/playlist/3OMDh8byU3ziE3eF8kpIdb?utm_source=generator"
+        width="100%" height="352" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <h3>URBAN FLOW</h3>
+    </a>
+
+    
+<a href="https://open.spotify.com/playlist/7Dw8PvSIfBaX4vZkXceLVj" target="_blank" class="playlist-card">
+    <iframe
+        src="https://open.spotify.com/embed/playlist/7Dw8PvSIfBaX4vZkXceLVj?utm_source=generator&theme=0"
+        width="100%"
+        height="352"
+        frameborder="0"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="eager">
+    </iframe>
+    <h3>HYPERPOP</h3>
+</a>
+
+
+</div>
+
+</section>
+
+<!-- TRACKER NEWS -->
+<section class="news" id="news">
+
+    <div class="news-header">
+        <div>
+            <span class="subtitle">EL UNDERGROUND AL DÍA</span>
+            <h2>TRACKER NEWS.</h2>
+            <p>Todo lo que sucede en la escena underground española.</p>
+        </div>
+
+        <div class="news-date">
+            UNDERGROUND CULTURE
+        </div>
+    </div>
+
+    <div class="news-layout">
+
+       
+<!-- NOTICIA DESTACADA -->
+<article class="featured-news">
+    <a href="#" target="_blank" class="news-link">
+
+        <div class="news-image">
+            <img src="images/news/disobey-noticia.jpg" alt="Disobey">
+            <span>RUMOR</span>
+        </div>
+
+        <div class="featured-content">
+            <span class="news-category">UNDERGROUND · POLÉMICAS</span>
+
+            <h3>¿POSIBLE RUPTURA EN DISOBEY? 8BELIAL Y ROOMTRASH DEJAN DE SEGUIR A YNESTROSA</h3>
+
+            <p>
+                Los movimientos recientes en redes sociales han despertado
+                especulaciones sobre una posible tensión dentro de Disobey.
+                Los seguidores han señalado que 8Belial y Roomtrash habrían
+                dejado de seguir a Ynestrosa.
+            </p>
+
+            <p>
+                Con fechas ya cerradas, surge otra incógnita:
+                ¿es un enfado real o podría esconderse una estrategia
+                para anunciar un nuevo trabajo juntos?
+            </p>
+
+            <span class="news-source">
+                TRACKER NEWS · RUMOR EN DESARROLLO
+            </span>
+        </div>
+
+    </a>
+</article>
+
+<!-- NOTICIA OMAR MONTES -->
+<article class="featured-news">
+    <a href="#" target="_blank" class="news-link">
+
+        <div class="news-image">
+            <img src="images/news/omarmontespereira-noticia.jpg" alt="Omar Montes en casa de Pereira">
+        </div>
+
+        <div class="featured-content">
+            <span class="news-category">NUEVOS LANZAMIENTOS · MÚSICA</span>
+
+            <h3>OMAR MONTES GRABA «DEMONIA» JUNTO A SHARAPOVA EN CASA DE PEREIRA</h3>
+
+            <p>
+                Omar Montes se ha desplazado hasta casa de Pereira
+                para grabar un tema junto a Sharapova, un artista
+                emergente poco conocido.
+            </p>
+
+            <p>
+                La canción, titulada «DEMONIA», ya está disponible
+                en Spotify y empieza a sonar en discotecas.
+            </p>
+
+            <span class="news-source">
+                TRACKER NEWS · NUEVO LANZAMIENTO
+            </span>
+        </div>
+
+    </a>
+</article>
+
+            
+<!-- NOTICIA QUEVEDO Y MVRK -->
+<article class="featured-news">
+    <a href="#" target="_blank" class="news-link">
+
+        <div class="news-image">
+            <img src="images/news/mvrkquevedo-noticia.jpg" alt="Quevedo y MVRK">
+        </div>
+
+        <div class="featured-content">
+            <span class="news-category">MÚSICA · ADELANTO</span>
+
+            <h3>QUEVEDO REVELA SU FACETA EN UNA BANDA DE MERENGUE DE CANARIAS</h3>
+
+            <p>
+                En un adelanto de un próximo podcast con MVRK,
+                Quevedo cuenta que lleva tiempo formando parte
+                de una banda de merengue de Canarias.
+            </p>
+
+            <p>
+                El grupo prepara su cuarto disco. Quevedo explica
+                que no suele compartir esta faceta en redes porque
+                la considera algo más íntimo. MVRK reconoce que
+                desconocía esta historia.
+            </p>
+
+            <span class="news-source">
+                TRACKER NEWS · ADELANTO
+            </span>
+        </div>
+
+    </a>
+</article>
+
+            <article class="latest-item">
+                <a href="#" target="_blank">
+                    <span>NUEVOS LANZAMIENTOS</span>
+                    <h4>TÍTULO DE LA NOTICIA</h4>
+                    <p>Resumen breve de la noticia.</p>
+                    <small>04 DIC 2026</small>
+                </a>
+            </article>
+
+            <article class="latest-item">
+                <a href="#" target="_blank">
+                    <span>ACTUALIDAD</span>
+                    <h4>TÍTULO DE LA NOTICIA</h4>
+                    <p>Resumen breve de la noticia.</p>
+                    <small>03 DIC 2026</small>
+                </a>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- SECCIÓN CONCIERTOS -->
+        <section class="concerts" id="concerts">
+
+            <div class="section-title">
+                <span>LIVE UNDERGROUND</span>
+                <h2>PRÓXIMOS CONCIERTOS.</h2>
+                <p>La escena underground también se vive en directo.</p>
+            </div>
+
+            <div class="concert-box">
+
+                <div class="concert-info">
+                    <span>TRACKER LIVE</span>
+                    <h3>PRÓXIMAS FECHAS</h3>
+                    <p>
+                        Conciertos, festivales, ciudades,
+                        salas y precios de entradas.
+                    </p>
+                </div>
+
+                <div class="concert-status">
+                    <span>LIVE MUSIC</span>
+                    <div class="live-dot"></div>
+                </div>
+
+            </div>
+
+            
+<div class="concert-list" id="concertList">
+
+
+
+<details class="tour-card">
+
+    <summary class="tour-summary">
+
+        <img src="images/discografia/mda/mda-2026.jpg" alt="Mil Días Amando">
+
+        <div class="tour-info">
+            <span>TRACKER LIVE · GIRA 2027</span>
+            <h3>MDA</h3>
+            <h4>MIL DÍAS AMANDO TOUR</h4>
+            <p>13 FECHAS · MARZO — ABRIL</p>
+        </div>
+
+        <span class="tour-toggle">VER FECHAS +</span>
+
+    </summary>
+
+    <div class="tour-dates">
+
+        <div class="tour-date">
+            <strong>04 MAR</strong>
+            <div><h4>Granada</h4><span>21:00 · Planta Baja</span></div>
+            <a href="#">ENTRADAS ↗</a>
+        </div>
+
+        <div class="tour-date">
+            <strong>05 MAR</strong>
+            <div><h4>Sevilla</h4><span>20:00 · Supra Music Hall</span></div>
+            <a href="#">ENTRADAS ↗</a>
+        </div>
+
+        <div class="tour-date">
+            <strong>06 MAR</strong>
+            <div><h4>Málaga</h4><span>21:30 · Sala Marte</span></div>
+            <a href="#">ENTRADAS ↗</a>
+        </div>
+
+        <div class="tour-date">
+            <strong>18 MAR</strong>
+            <div><h4>Donosti</h4><span>20:00 · Dabadaba</span></div>
+            <a href="#">ENTRADAS ↗</a>
+        </div>
+
+        <div class="tour-date">
+            <strong>19 MAR</strong>
+            <div><h4>Oviedo</h4><span>20:00 · Almacenes Kuivi</span></div>
+            <a href="#">ENTRADAS ↗</a>
+        </div>
+
+        <div class="tour-date">
+            <strong>20 MAR</strong>
+            <div><h4>Bilbao</h4><span>20:00 · Sala Fever</span></div>
+            <a href="#">ENTRADAS ↗</a>
+        </div>
+
+        <div class="tour-date">
+            <strong>01 ABR</strong>
+            <div><h4>Valencia</h4><span>19:30 · Sala Moon</span></div>
+            <a href="#">ENTRADAS ↗</a>
+        </div>
+
+        <div class="tour-date">
+            <strong>02 ABR</strong>
+            <div><h4>Murcia</h4><span>21:00 · Sala Mamba</span></div>
+            <a href="#">ENTRADAS ↗</a>
+        </div>
+
+        <div class="tour-date">
+            <strong>04 ABR</strong>
+            <div><h4>Zaragoza</h4><span>20:00 · Sala Oasis</span></div>
+            <a href="#">ENTRADAS ↗</a>
+        </div>
+
+        <div class="tour-date">
+            <strong>22 ABR</strong>
+            <div><h4>Santiago de Compostela</h4><span>19:30 · Sala Capitol</span></div>
+            <a href="#">ENTRADAS ↗</a>
+        </div>
+
+        <div class="tour-date">
+            <strong>23 ABR</strong>
+            <div><h4>A Coruña</h4><span>19:30 · The Clab</span></div>
+            <a href="#">ENTRADAS ↗</a>
+        </div>
+
+        <div class="tour-date">
+            <strong>29 ABR</strong>
+            <div><h4>Madrid</h4><span>19:30 · La Riviera</span></div>
+            <a href="#">ENTRADAS ↗</a>
+        </div>
+
+        <div class="tour-date">
+            <strong>30 ABR</strong>
+            <div><h4>Barcelona</h4><span>20:00 · La (2) de Apolo</span></div>
+            <a href="#">ENTRADAS ↗</a>
+        </div>
+
+    </div>
+
+</details>
+
+
+</div>
+</section>
+     <!-- FOOTER TRACKER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>TRACKER.</h2>
+                <p>THE SPANISH UNDERGROUND CULTURE.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#inicio">INICIO</a>
+                <a href="#charts">CHARTS</a>
+                <a href="#artistas">ARTISTAS</a>
+                <a href="#tracks">TRACKS</a>
+                <a href="#news">NOVEDADES</a>
+                <a href="#concerts">CONCIERTOS</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 TRACKER. ALL RIGHTS RESERVED.
+        </div>
+
+    </footer>
+<script src="./script.js"></script>
+
+</body>
+</html>
+
+/* ARTISTAS TRACKER */
+
+.artists-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.artist-card {
+    background: #111116;
+    border: 1px solid #292932;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.artist-card:hover {
+    transform: translateY(-6px);
+    border-color: #a855f7;
+}
+
+.artist-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.artist-info {
+    padding: 20px;
+}
+
+.artist-info h3 {
+    color: #ffffff;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.artist-info p {
+    color: #a855f7;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.artist-info button {
+    margin-top: 18px;
+    padding: 10px 16px;
+    background: #b5ff00;
+    color: #0b0b0f;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
